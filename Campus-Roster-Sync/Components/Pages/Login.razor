@@ -1,0 +1,15 @@
+@page "/"
+
+<PageTitle>Login</PageTitle>
+
+<h1>Hello</h1>
+
+<span><InputText ValueExpression=@Username>Username</InputText></span>
+<span><InputText>Password</InputText></span>
+
+@code {
+    [Parameter]
+    public string Username { get; set; } = "";
+    public string Password { get; set; } = "";
+
+}
